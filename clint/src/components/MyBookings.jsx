@@ -46,7 +46,7 @@ const MyBookings = () => {
   return (
     <div className="max-w-7xl mx-auto px-5 md:px-10 py-10">
 
-      <h1 className="text-4xl font-bold">
+      <h1 className="text-4xl font-bold mt-14">
         My Bookings
       </h1>
 
